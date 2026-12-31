@@ -1,0 +1,11 @@
+{
+    "name": "PrestigeHomeGround",
+    "version_number": "1.0.0",
+    "website_url": "https://github.com/drewkeating/Valheim-PrestigeHomeGround",
+    "description": "Companion for Emeraude Prestige: monsters from dungeons, villages and other chosen places never ignore you, however good your armor. Server-synced.",
+    "dependencies": [
+        "denikson-BepInExPack_Valheim-5.4.2360",
+        "ValheimModding-Jotunn-2.30.2",
+        "Emeraude-EmeraudePrestige-1.0.1"
+    ]
+}
